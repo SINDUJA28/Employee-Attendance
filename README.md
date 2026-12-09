@@ -52,7 +52,6 @@
 - Organised the project files for portfolio presentation.
 
 **Business Insights**
-
 1. Most employees maintain a high attendance percentage, with only a small group needing follow-up.
 2. Certain departments show a higher rate of late arrivals than others, which HR could investigate.
 3. Attendance may dip slightly around certain months (e.g., holiday season), which is useful for planning.
@@ -71,7 +70,6 @@
 
 
 **Project Outcome**
-
 Developed an Excel-based Employee Attendance Analytics project using data cleaning, Excel formulas, Pivot Tables, charts, and an interactive dashboard to support HR attendance analysis.
 
 **Tools Used:** Microsoft Excel, Pivot Tables, Excel Formulas, Charts, and Slicers.
