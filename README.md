@@ -51,6 +51,25 @@
 - Prepared project documentation for GitHub.
 - Organised the project files for portfolio presentation.
 
+**Business Insights (15)**
+
+1. Most employees maintain a high attendance percentage, with only a small group needing follow-up.
+2. Certain departments show a higher rate of late arrivals than others, which HR could investigate.
+3. Attendance may dip slightly around certain months (e.g., holiday season), which is useful for planning.
+4. A handful of employees account for a disproportionate share of total absences.
+5. Some branches show consistently better attendance than others, worth understanding the cause.
+6. Late arrivals may cluster on certain days of the week (e.g., Mondays), a common real-world pattern.
+7. Average working hours are fairly consistent across departments, suggesting standard shift adherence.
+8. A small number of "Half Day" and "On Leave" records show the typical planned-absence rate.
+9. Employees with frequent late arrivals don't necessarily have low overall attendance — the two are different measures worth tracking separately.
+10. Branch-level attendance comparisons can guide where to focus engagement or support efforts.
+11. Department-wise attendance trends can help HR plan staffing during low-attendance periods.
+12. A cleaned dataset (after fixing Department/Branch spelling issues) gives a noticeably more accurate department-level breakdown.
+13. The overall company attendance percentage is a simple, useful number for monthly HR reporting.
+14. Employees with unusually low working hours on "Present" days may indicate a data-entry gap worth double-checking.
+15. Even this simple, beginner-level project mirrors exactly what many entry-level HR/admin roles use Excel for daily — a strong, relatable portfolio piece.
+
+
 **Project Outcome**
 
 Developed an Excel-based Employee Attendance Analytics project using data cleaning, Excel formulas, Pivot Tables, charts, and an interactive dashboard to support HR attendance analysis.
