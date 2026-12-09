@@ -51,7 +51,7 @@
 - Prepared project documentation for GitHub.
 - Organised the project files for portfolio presentation.
 
-**Business Insights (15)**
+**Business Insights**
 
 1. Most employees maintain a high attendance percentage, with only a small group needing follow-up.
 2. Certain departments show a higher rate of late arrivals than others, which HR could investigate.
